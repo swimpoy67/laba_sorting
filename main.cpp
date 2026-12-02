@@ -1,6 +1,6 @@
 
 #include <stdio.h>
-#include "selection_sort.h"
+#include "merge_sort.h"
 
 int main()
 {
@@ -13,7 +13,7 @@ int main()
         printf("%d ", arr[i]);
     }
 
-    selection_sort(arr, size);
+    merge_sort(arr, size);
 
     printf("\nПосле сортировки: ");
     for (int i = 0; i < size; i++) {
