@@ -1,6 +1,6 @@
 
 #include <stdio.h>
-#include "insertion_sort_with_swaps.h"
+#include "insertion_sort.h"
 
 int main()
 {
@@ -13,7 +13,7 @@ int main()
         printf("%d ", arr[i]);
     }
 
-    insertion_sort_with_swaps(arr, size);
+    insertion_sort(arr, size);
 
     printf("\nПосле сортировки: ");
     for (int i = 0; i < size; i++) {
