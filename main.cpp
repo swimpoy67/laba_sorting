@@ -1,6 +1,6 @@
 
 #include <stdio.h>
-#include "insertion_sort_with_swaps.h".h"
+#include "insertion_sort_with_swaps.h"
 
 int main()
 {
