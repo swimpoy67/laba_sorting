@@ -1,5 +1,5 @@
 #include "stupid_sort.h"
-#include <stdio.h>
+
 
 
 
