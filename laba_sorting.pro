@@ -7,9 +7,11 @@ SOURCES += \
         insertion_sort.cpp \
         insertion_sort_with_swaps.cpp \
         main.cpp \
+        selection_sort.cpp \
         stupid_sort.cpp
 
 HEADERS += \
     insertion_sort.h \
     insertion_sort_with_swaps.h \
+    selection_sort.h \
     stupid_sort.h
